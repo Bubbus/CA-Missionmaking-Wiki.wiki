@@ -6,7 +6,7 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 
 
 * [Mark all medics as medics.](./Mark-all-Medics)
-* Mark all engineers as engineers.
+* [Mark all engineers as engineers.](./Mark-all-Engis)
 * Make sure engineers have toolkits.
 * Test all new scripts.
 * Test everything on a dedicated server.
