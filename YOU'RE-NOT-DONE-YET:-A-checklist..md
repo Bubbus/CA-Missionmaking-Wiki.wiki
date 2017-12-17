@@ -5,7 +5,7 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 **YOU'RE NOT DONE YET** until you:
 
 
-* Mark all medics as medics.
+* [Mark all medics as medics.](../MarkMedics)
 * Mark all engineers as engineers.
 * Make sure engineers have toolkits.
 * Test all new scripts.
