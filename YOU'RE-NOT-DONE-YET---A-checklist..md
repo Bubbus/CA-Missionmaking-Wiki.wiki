@@ -1,0 +1,41 @@
+This is a checklist of all the things I've had go wrong in a mission.  every time something awful has happened, I've added it to the checklist.
+
+Each line of the checklist will open a page dedicated to why it's there, how to check it, or how to make the most of it.
+
+**YOU'RE NOT DONE YET** until you:
+
+
+* Mark all medics as medics.
+* Mark all engineers as engineers.
+* Make sure engineers have toolkits.
+* Test all new scripts.
+* Test everything on a dedicated server.
+* Test all interactions.
+* Time-trial the mission with godmode and a friend.
+* Set modules to decent values.
+* Add extra tires to vehicles.
+* Add extra tracks to tanks.
+* Empty out all empty or scripted crates.
+* Fill up all custom-filled crates.
+* Give all players a loadout.
+* Visually inspect all loadouts.
+* Make sure all loadouts are not overloaded.
+* Give all enemies a loadout.
+* Test all triggers.
+* Test all spawn-ins.
+* Test all waypoints.
+* Make sure vehicles don't just sit still.
+* Customize all the endings.
+* Make sure the date and year is right.
+* Check SafeStart is enabled.
+* Check AI caching is configured right.
+* Put briefing text in briefing.
+* Remember to give squad leaders long range (152) radios.
+* Write a list of points to bring up at briefing.
+* Disable AI unconsciousness (ca doesn't like it).
+* Prepare to be CO as Zeus.
+* Allow Zeus to speak BLUFOR language (eg. not Greek).
+* Make sure you can trigger the endings (need to be admin before going to briefing screen).
+* Make sure Zeus is usable as a voted-in admin.
+* Check the roster for squad names and structure errors.
+* Make sure all spawn triggers and spawn calls are server only (_very_ important).
