@@ -4,8 +4,8 @@ If you make a squad from scratch, they will not have any skills.  If you make a 
 
 1. Select the medic, and double click to get into the Attributes page.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/mkmed-1.jpg)
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Mark-all-Medics/mkmed-1.jpg)
 
 2. Scroll down to the bottom, and find the "ACE Options" section.  Open it, and make sure that "Is Medic" is set to either the "Regular Medic" or "Doctor" setting.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/mkmed-2.jpg)
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Mark-all-Medics/mkmed-2.jpg)
