@@ -43,4 +43,4 @@ If a vehicle already has a toolkit, this will simply give it a 2nd toolkit.  If 
 
 ## 4. Put a toolkit in all vehicles.
 
-Like above, but for every vehicle.
+Like above, but for every vehicle.  This means the engineer doesn't need to carry a heavy toolkit around all the time - whenever a vehicle needs help, the engineer can use the vehicle's toolkit.
