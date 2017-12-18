@@ -32,6 +32,6 @@ You can either add spares to a logistics vehicle or to the fighting vehicles, de
 
 ## Max cargo size
 
-Be aware that vehicles have a default cargo capacity.  Trying to add more spare parts then the vehicle can carry will not work.  To change this, double-click the vehicle and go to the 'ACE Options' section of the Attributes page.  In the example below, I have given my `example_apc` 8 cargo spaces, which is enough for a full set of 8 tires.
+Be aware that vehicles have a default cargo capacity.  Trying to add more spare parts than the vehicle can carry will not work.  To change this, double-click the vehicle and go to the 'ACE Options' section of the Attributes page.  In the example below, I have given my `example_apc` 8 cargo spaces, which is enough for a full set of 8 tires.
 
 ![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Add-Repair-Supplies/rs-cargo.jpg)
