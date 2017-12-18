@@ -1,4 +1,4 @@
-This is a checklist of all the things I've had go wrong in a mission.  every time something awful has happened, I've added it to the checklist.
+This is a checklist of all the things I've had go wrong in a mission.  Every time something awful has happened, I've added it to the checklist.
 
 Each line of the checklist will open a page dedicated to why it's there, how to check it, or how to make the most of it.
 
