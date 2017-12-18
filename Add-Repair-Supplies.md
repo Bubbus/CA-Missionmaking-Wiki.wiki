@@ -29,3 +29,9 @@ You can either add spares to a logistics vehicle or to the fighting vehicles, de
 6. To reduce the amount of work needed to do this for more vehicles, you can share this module with many vehicles.  To do this, add their names to the 'List' input.  In the example below, `example_apc`, `a_different_apc` and `a_car` each get an additional three spares.
 
 ![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Add-Repair-Supplies/rs-list.jpg)
+
+## Max cargo size
+
+Be aware that vehicles have a default cargo capacity.  Trying to add more spare parts then the vehicle can carry will not work.  To change this, double-click the vehicle and go to the 'ACE Options' section of the Attributes page.  In the example below, I have given my `example_apc` 8 cargo spaces, which is enough for a full set of 8 tires.
+
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Add-Repair-Supplies/rs-cargo.jpg)
