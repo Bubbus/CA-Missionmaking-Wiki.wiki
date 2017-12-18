@@ -9,9 +9,9 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * [Mark all engineers as engineers.](./Mark-all-Engis)
 * [Make sure engineers have toolkits.](./Give-Engis-Toolkits)
 * [Test all new scripts.](./Test-all-scripts)
-* Test everything on a dedicated server.
-* Test all interactions.
-* Time-trial the mission with godmode and a friend.
+* [Test everything on a dedicated server.](./Test-all-scripts)
+* [Test all interactions.](./Test-all-scripts)
+* [Time-trial the mission with godmode and a friend.](./Time-Trial-Mission)
 * Set modules to decent values.
 * Add extra tires to vehicles.
 * Add extra tracks to tanks.
