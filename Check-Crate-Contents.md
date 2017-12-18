@@ -19,6 +19,7 @@ Gearscript contains gear definitions for crates.  This means you can fill up a c
 This will fill the crate with enough ammo, gear and supplies to re-arm a full squad.
 
 (You can replace `"crate_med"` with `"crate_small"` or `"crate_large"` to fill the crate with more or less supplies.)
+
 (You can replace `"blu_f"` with `"opf_f"` or `"ind_f"` to fill it with enemy or guerilla supplies.)
 
 Note: if you use Gearscript to fill crates, your Gearscript will also apply to admin-spawned supply crates (from the map menu).  Useful knowledge in case your mission has too few resupply crates and you need to re-arm your players.
