@@ -14,8 +14,8 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * [Time-trial the mission with godmode and a friend.](./Time-Trial-Mission)
 * [Make sure to remove the time-trial players after use.](./Time-Trial-Mission)
 * [Set modules to decent values.](./Set-Module-Values)
-* Add extra tires to vehicles.
-* Add extra tracks to tanks.
+* [Add extra tires to vehicles.](./Add-Repair-Supplies)
+* [Add extra tracks to tanks.](./Add-Repair-Supplies)
 * Empty out all empty or scripted crates.
 * Fill up all custom-filled crates.
 * Give all players a loadout.
