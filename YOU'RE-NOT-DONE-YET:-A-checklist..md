@@ -40,3 +40,4 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * Make sure Zeus is usable as a voted-in admin.
 * Check the roster for squad names and structure errors.
 * [Make sure all spawn triggers and spawn calls are server only (_very_ important).](Make-Spawners-Serverside)
+* Make a list of radio channels for each squad or vehicle.
