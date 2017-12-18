@@ -21,6 +21,6 @@ To change mission settings:
 
 ![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Set-Module-Values/sv-vals.jpg)
 
-3. More settings exist in the Modules menu.  You can click on the icon on the right-hand side of the screen (or press F5) to see every settings-object in the game.  Some are very interesting!
+3. More settings exist in the 'Systems' menu.  You can click on the icon on the right-hand side of the screen (or press F5) to see every settings-object in the game.  Some are very interesting!
 
 ![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Set-Module-Values/sv-rads.jpg)
