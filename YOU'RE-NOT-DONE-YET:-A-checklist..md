@@ -12,7 +12,7 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * [Test everything on a dedicated server.](./Test-all-scripts)
 * [Test all interactions.](./Test-all-scripts)
 * [Time-trial the mission with godmode and a friend.](./Time-Trial-Mission)
-* Make sure to remove the time-trial players after use.
+* [Make sure to remove the time-trial players after use.](./Time-Trial-Mission)
 * Set modules to decent values.
 * Add extra tires to vehicles.
 * Add extra tracks to tanks.
