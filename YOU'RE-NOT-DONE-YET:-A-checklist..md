@@ -16,8 +16,8 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * [Set modules to decent values.](./Set-Module-Values)
 * [Add extra tires to vehicles.](./Add-Repair-Supplies)
 * [Add extra tracks to tanks.](./Add-Repair-Supplies)
-* Empty out all empty or scripted crates.
-* Fill up all custom-filled crates.
+* [Empty out all empty or scripted crates.](./Check-Crate-Contents)
+* [Fill up all custom-filled crates.](./Check-Crate-Contents)
 * Give all players a loadout.
 * Visually inspect all loadouts.
 * Make sure all loadouts are not overloaded.
