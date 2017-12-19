@@ -7,14 +7,14 @@ To use Gearscript as it was intended, Klima has made an excellent video tutorial
 
 Using Gearscript properly has some benefits and downsides:
 
-* + Crates and vehicles filled by Gearscript will contain the proper kinds of ammo and gear.
-* + Admin supply drops will contain the correct gear.
-* + The default units that come with the framework will be taken care of.
-* - The unit loadouts aren't easy to customize.
-* - Finding the right item names can be a pain.
-* - It's not very fun.
+* Crates and vehicles filled by Gearscript will contain the proper kinds of ammo and gear.
+* Admin supply drops will contain the correct gear.
+* The default units that come with the framework will be taken care of.
+* The unit loadouts aren't easy to customize.
+* Finding the right item names can be a pain.
+* It's not very fun.
 
-There's another way to use Gearscript, that sacrifices some of the upsides to negate all of the downsides.  Read on if you're interested.
+There's another way to use Gearscript, that sacrifices some of the upsides to negate all of the downsides.  There is still some need to do code, but when I do it this way I still have more fun.  Read on if you're interested.
 
 ## Doing 'Gearscript' (the fun way).
 
@@ -81,14 +81,14 @@ If it does, the next step is easy.
 
 5. Finally, put curly brackets around your code `{` and `}`.  After the last one, put a `;` there.  Before the first one, put `case "my_loadout":` there.
 
-When it's done it should look like this:
+If you're not sure, look at the picture below.  When it's done it should look like this:
 
 ![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-santacode.jpg)
 
 Your loadout is ready.  Now it's time to add it to the Gearscript and you're done.
 
-6. Go back to your Gearscript.  You can copy your code and paste it into the blank space before the word `default`. 
- (If you did it right, it will also come after the `{` which is under the `switch (_typeofUnit) do` line.  It will be between the `{` and the word `default`.)
+6. Copy your loadout code and then go back to your Gearscript.  Paste the loadout directly above the word `default`. 
+ (If you did it right, there will be a `{` above your loadout which is connected to the `switch (_typeofUnit) do` line.)
 
 To be totally clear, it should look like this:
 
@@ -96,16 +96,89 @@ To be totally clear, it should look like this:
 
 7. If you did it right, your loadout is now ready to use!  When you get good at this, you will spend more time in the loadouts screen than in the text editor, and using Gearscript will become fun!
 
-You can repeat this process (Steps 1-7) as many times as you like to make new loadouts.  Every time, paste your code underneath the one you pasted before, but always in the space between your last code and the word `default`.
+You can repeat this process (Steps 1-7) as many times as you like to make new loadouts.  Every time, paste your code underneath the one you pasted before, but always between your last code and the word `default`.
 
-Once you've done that, you might get a bug where red-dot sights appear on your guns.  To fix this, search for this line:
+Once you've done that, you might get a bug where the wrong sights appear on your guns.  To fix this, search for this line:
 ```
 #include "f_assignGear_attachments.sqf";
 ```
-Once you find it, delete it.  The bug will be fixed.  That line was meant to work with the original gearscripts, and doesn't work with the way we're doing things.
+Once you find it, delete it.  The bug will be fixed.
 
 ### Advanced Gearscript abuse: crates and vehicle loadouts
 
-Doing the process above is a great way to make perfectly customized loadouts.
+Doing the process above is a great way to make perfectly customized loadouts.  One of the downsides is that crates and vehicles don't have the right items in them anymore.  You can fix this easily with the following process - and if you do it exactly right then it'll work for admin supply drops too!  
 
-1. Look at the loadouts you made before.  You will see some lines which do things like `addItemToUniform` and `addItemToBackpack`.  These are usually things like 
+1. Look at the loadouts you made before.  You will see some lines which do things like `addItemToUniform` and `addItemToBackpack`.  These are usually things like ammo, bandages and grenades.  I've highlighted some examples below:
+
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-items.jpg)
+
+Every item that you can put in a loadout can also be added to a crate or a vehicle.  Including uniforms and weapons!
+
+2. Copy the names of items which you want to put into a crate or vehicle. These usually look like `"ACE_morphine"` or `"rhs_mag_smaw_HEDP"`.  Make a list of these names, like the one I've made below:
+
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-list.jpg)
+
+3. Change each of the lines in your list (for example, `"ACRE_PRC152"`), change it so it looks like this:
+```
+_unit addItemCargoGlobal ["ACRE_PRC152", 2];
+```
+This is now a line of code which adds your item to the crate.  In this example, it adds two ACRE radios to the crate.
+
+You can do this by hand, but if your text editor supports 'Regular Expressions' (Notepad++ does this!) then you can use this instead:
+```
+Find: ^(.+)$
+Replace: _unit addItemCargoGlobal [\1, 2];
+```
+This will do the hard work for you when your Find and Replace window is set to 'Regular Expressions' mode.  If you don't know what this means, just do it by hand!
+
+4. Finally, copy and paste the code below, and then paste your list inside it:
+```
+
+case "crate_med":
+{
+	clearWeaponCargoGlobal _unit;
+	clearMagazineCargoGlobal _unit;
+	clearItemCargoGlobal _unit;
+	clearBackpackCargoGlobal _unit;
+
+	// PASTE YOUR LIST RIGHT HERE
+
+}
+```
+
+When you're finished, it should look like this:
+
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-cratelist.jpg)
+
+You're done!  This is a Gearscript loadout which works on crates and vehicles instead of players.  You can paste it into the Gearscript beside your player loadouts and it'll work fine.
+
+A `"crate_med"` means a medium-sized crate.  You should fill this with enough to supply a full-sized squad.  Admin supply drops use `"crate_med"`, so whatever you put in here will be used for those too.  
+This will also usually be a good amount of items for a vehicle too, so you only need to make a `"crate_med"` loadout for everything (unless you also want to make special crates with special weapons inside...).
+
+## Using Gearscript on players, vehicles and crates.
+
+1. Go to your Gearscript.  Use your text editor's Find All feature to find the word "case".  You should see something like like this:
+
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-case.jpg)
+
+Each of those lines is a loadout.  "co" is commander, "crate_small" is a small crate...
+
+2. Go to your player in the mission editor.  Open up the Attributes page and paste this code in the 'Init' box:
+```
+["co",this] call f_fnc_assignGear;
+```
+This will turn your player into a commander.  This code knows if the player is a friendly or enemy unit, and will automatically use the correct loadout.  
+
+If you want to force an enemy unit to wear friendly clothes (or some other combination), then use the `"blu_f"` part as shown in Step 3:
+
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-commander.jpg)
+
+3. Go to a crate or a vehicle.  Paste this code into its 'Init' box:
+```
+["crate_med",this,"blu_f"] call f_fnc_assignGear;
+```
+This will fill it with the items which should be in a medium-sized crate.  This should be good enough for almost everything, so you only really need to make a "crate_med" loadout.
+
+Remember to set the "blu_f" part to "opf_f" if it's supposed to be an enemy crate, or "ind_f" for an insurgents' crate.
+
+When you're finished, go into the mission and make sure the loadouts have all the right stuff in them.  I keep forgetting to give players smoke grenades - your blind-spots may differ.
