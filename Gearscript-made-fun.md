@@ -20,15 +20,16 @@ There's another way to use Gearscript, that sacrifices some of the upsides to ne
 
 To do it this way, you will need two things:
 1. An advanced text editor (like Notepad++ or Atom).
-2. To run Arma 3 in windowed or berderless-windowed mode (otherwise you'll have to wait 10 seconds every time you use the text editor).
+2. To run Arma 3 in windowed or borderless-windowed mode (otherwise you'll have to wait 10 seconds every time you use the text editor).
 
 ### Getting ready...
 1. Get your text editor set up and go to your mission folder.  Once you're there, go into 'f', and then go into 'assignGear'.  You'll find a folder full of Gearscripts.
 
 ![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-gearfolder.jpg)
 
-2. If you want to edit friendly units, open up the 'f_assignGear_nato.sqf' script.  
-* Enemies are 'f_assignGear_csat.sqf' and independents are 'f_assignGear_aaf.sqf'.  The other scripts aren't really used, but you can rename them to one of the names above to do a quick and easy gear change for the entire team.
+2. If you want to edit friendly units, open up the `f_assignGear_nato.sqf` script.  
+* Enemies are `f_assignGear_csat.sqf` and independents are `f_assignGear_aaf.sqf`.  The other scripts aren't really used, but you can rename them to one of the names above to do a quick and easy gear change for the entire team.
+* You can see in the picture above there's some files called `opBear-etc` and 'opHome-etc'.  These are Gearscripts which I've made in the past and saved for later use.  If I want to make a mission with Russians in it, I can just rename `opBear-russians-etc` to `f_assignGear_nato.sqf` and I'm already good to go.
 
 3. Search for this line of code in the script you just opened:
 ```
@@ -71,7 +72,7 @@ When you're ready, click on the "EXPORT" button.  A box will appear saying 'Data
 ![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-santa.jpg)
 
 3. Go to your text editor and paste the loadout into a new, empty text file.
-If this worked right, you should see some lines of code.  The first like should look like:
+If this worked right, you should see some lines of code.  The first one should look like this:
 ```
 comment "Exported from Arsenal by (your name)";
 ```
@@ -88,7 +89,7 @@ If you're not sure, look at the picture below.  When it's done it should look li
 Your loadout is ready.  Now it's time to add it to the Gearscript and you're done.
 
 6. Copy your loadout code and then go back to your Gearscript.  Paste the loadout directly above the word `default`. 
- (If you did it right, there will be a `{` above your loadout which is connected to the `switch (_typeofUnit) do` line.)
+ (If you did it right, there will be a `{` above your loadout which is connected to the `switch` line.)
 
 To be totally clear, it should look like this:
 
