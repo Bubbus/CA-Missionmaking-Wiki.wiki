@@ -18,10 +18,10 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * [Add extra tracks to tanks.](./Add-Repair-Supplies)
 * [Empty out all empty or scripted crates.](./Check-Crate-Contents)
 * [Fill up all custom-filled crates.](./Check-Crate-Contents)
-* Give all players a loadout.
-* Visually inspect all loadouts.
-* Make sure all loadouts are not overloaded.
-* Give all enemies a loadout.
+* [Give all players a loadout.](./Gearscript-made-fun)
+* [Visually inspect all loadouts.](./Gearscript-made-fun)
+* [Make sure all loadouts are not overloaded.](./Gearscript-made-fun)
+* [Give all enemies a loadout.](./Gearscript-made-fun)
 * Test all triggers.
 * Test all spawn-ins.
 * Test all waypoints.
