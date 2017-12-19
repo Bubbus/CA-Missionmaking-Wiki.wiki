@@ -12,11 +12,12 @@ Each of those lines is a loadout.  "co" is commander, "crate_small" is a small c
 ```
 ["co",this] call f_fnc_assignGear;
 ```
+
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-commander.jpg)
+
 This will turn your player into a commander.  This code knows if the player is a friendly or enemy unit, and will automatically use the correct loadout.  
 
 If you want to force an enemy unit to wear friendly clothes (or some other combination), then use the `"blu_f"` part as shown in Step 3:
-
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-commander.jpg)
 
 3. Go to a crate or a vehicle.  Paste this code into its 'Init' box:
 ```
