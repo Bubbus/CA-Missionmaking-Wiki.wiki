@@ -92,4 +92,4 @@ Once you find it, delete it.  The bug will be fixed.
 
 ## Note about crates
 If you do it this way, crates will have the wrong items inside.  You can fix this with the steps below:
-## (Advanced Gearscript abuse: crates and vehicle loadouts)[./Fun-gearscript:-crates-and-vehicles]
+### > [Advanced Gearscript abuse: crates and vehicle loadouts](./Fun-gearscript:-crates-and-vehicles)
