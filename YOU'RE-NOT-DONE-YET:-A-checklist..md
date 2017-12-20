@@ -29,7 +29,7 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * Customize all the endings.
 * Make sure the date and year is right.
 * Check SafeStart is enabled.
-* Check AI caching is configured right.
+* [Check AI caching is configured right.](./AI-Caching)
 * Put briefing text in briefing.
 * Remember to give squad leaders long range (152) radios.
 * Write a list of points to bring up at briefing.
