@@ -1,6 +1,6 @@
 ## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
 
-SafeStart is a feature which stops killing eachother at the start of the mission.  It does this by deleting bullets and grenades before they can be fired or thrown.
+SafeStart is a feature which stops players killing eachother at the start of the mission.  It does this by deleting bullets and grenades before they can be fired or thrown.
 
 You should have a SafeStart period in your mission in case players accidentally shoot at eachother or throw the wrong grenade.
 
