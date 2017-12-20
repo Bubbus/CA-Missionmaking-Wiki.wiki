@@ -94,8 +94,6 @@ Sometimes you don't want just one squad to spawn.  To add more squads, follow th
 
 1. Click on your spawn marker and copy it (press `CTRL+C`).  Paste the marker a few times (`CTRL+V`).  If your marker ends in a number like mine, the number will go up by 1 for each new marker.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Make-spawn-triggers/mt-multitrigger.jpg)
-
 2. Find the line of code you made for your spawn trigger earlier on.  Copy-paste it and change it for your new spawn markers.  Here is how my trigger's code looks after I did this:
 ```
 [["ftl","ar","aar","lat","r","r"], "port_city_west_1", "port_city_west_attack", "opf_f", east] spawn ca_fnc_spawnattack;
