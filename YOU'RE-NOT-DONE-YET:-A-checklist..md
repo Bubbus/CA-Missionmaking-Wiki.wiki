@@ -22,8 +22,8 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * [Visually inspect all loadouts.](./Gearscript-made-fun)
 * [Make sure all loadouts are not overloaded.](./Gearscript-made-fun)
 * [Give all enemies a loadout.](./Gearscript-made-fun)
-* Test all triggers.
-* Test all spawn-ins.
+* [Test all triggers.](./Make-spawn-triggers)
+* [Test all spawn-ins.](./Make-spawn-triggers)
 * Test all waypoints.
 * Make sure vehicles don't just sit still.
 * Customize all the endings.
@@ -33,7 +33,7 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * Put briefing text in briefing.
 * Remember to give squad leaders long range (152) radios.
 * Write a list of points to bring up at briefing.
-* Disable AI unconsciousness (ca doesn't like it).
+* Disable AI unconsciousness (CA doesn't like it).
 * Prepare to be CO as Zeus.
 * Allow Zeus to speak BLUFOR language (eg. not Greek).
 * Make sure you can trigger the endings (need to be admin before going to briefing screen).
