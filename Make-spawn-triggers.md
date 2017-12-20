@@ -163,6 +163,8 @@ Always try to keep spawn markers roughly 100m away from the trigger's center at 
 
 ![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Make-spawn-triggers/mt-multitrigger.jpg)
 
-There's three triggers here, for the center of town, the sough-west district and the north-east district.  This makes sure that players never have enemies spawn right in front of them, and also makes the enemies only spawn in when needed: you're not going to spawn north-east enemies until players have moved through the south-west.
+There's three triggers here: the center of town, the south-west district and the north-east district.  This makes sure that players never have enemies spawn right in front of them, and also makes the enemies only spawn in when needed: you're not going to spawn north-east enemies until players have moved through the south-west.
 
 To get this working, I just followed the steps above three times.  To make this faster, you can copy-paste the first trigger and then change the names and lines of code.
+
+You can also mix these spawn triggers with pre-placed AI.  I did this to add some tanks in the streets and some snipers on rooftops.
