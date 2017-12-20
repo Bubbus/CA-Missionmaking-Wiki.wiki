@@ -48,7 +48,7 @@ This is the squad of infantry that will spawn with your trigger.
 
 4. Decide how your AI will behave when they spawn in.
 
-There are many spawn-scripts which make the AI do different things when they spawn.  They can charge, defend, attack or do nothing.  This tutorial will focus on attacking infantry.  You can see how to use the other types [here.](./Spawnscript-types)
+There are many spawn-scripts which make the AI do different things when they spawn.  They can charge, defend, attack or do nothing.  This tutorial will focus on attacking infantry.  You can see how to use the other scripts [by clicking here.](./Spawnscript-types)
 
 5. To make infantry which attack, they need two things:
 * A place to spawn.
@@ -96,6 +96,74 @@ Sometimes you don't want just one squad to spawn.  To add more squads, follow th
 
 ![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Make-spawn-triggers/mt-multitrigger.jpg)
 
-2. Look at the code below.  This is a wrapper for multiple spawn-scripts which spaces them out
+2. Find the line of code you made for your spawn trigger earlier on.  Copy-paste it and change it for your new spawn markers.  Here is how my trigger's code looks after I did this:
+```
+[["ftl","ar","aar","lat","r","r"], "port_city_west_1", "port_city_west_attack", "opf_f", east] spawn ca_fnc_spawnattack;
+[["ftl","gren","lat","r","r","r"], "port_city_west_2", "port_city_west_attack", "opf_f", east] spawn ca_fnc_spawnattack;
+[["ftl","m","ar","ar","gren","r"], "port_city_west_3", "port_city_west_attack", "opf_f", east] spawn ca_fnc_spawnattack;
+```
+The only thing that needs to be changed is `"port_city_west_1"`, `"port_city_west_2"` and `"port_city_west_3"`.  I also changed the squads for each line but that isn't necessary.
+
+Your squads are ready to go.  There is one last step but it's totally optional:
+
+3. Look at the code below.  This is a way of writing the spawn scripts which has some important benefits.
+
+```
+[] spawn 
+{
+    if (!isServer) exitWith {};
+
+    [["ftl","ar","aar","lat","r","r"], "port_city_west_1", "port_city_west_attack", "opf_f", east] spawn ca_fnc_spawnattack;
+    sleep 4;
+
+    [["ftl","gren","lat","r","r","r"], "port_city_west_2", "port_city_west_attack", "opf_f", east] spawn ca_fnc_spawnattack;
+    sleep 4;
+
+    [["ftl","m","ar","ar","gren","r"], "port_city_west_3", "port_city_west_attack", "opf_f", east] spawn ca_fnc_spawnattack;
+    sleep 4;
+};
+```
+
+What does this do?  Let's break it down:
+* `[] spawn { blah };` is a special code wrapper which tells Arma that your code is going to take a long time to run and it shouldn't wait around (or freeze!).  this is important because...
+* `sleep 4;` tells Arma to wait around for 4 seconds before moving to the next line of code.
+* `if (!isServer) exitWith {};` makes sure the trigger is only running on the server.  This is a fail-safety for if you forget to tick the `Server Only` tick-box.  It isn't 100% necessary to add but if you forget to tick that tick-box then your mission will fail horribly.
+
+Because this code makes the squads spawn slower (1 squad per 4 seconds), your players are much less likely to notice "spawn lag" (which is when the game slows down a lot to process a lot of new AI at once).  Because the spawn lag is nearly removed with this method, you can surprise or ambush the players more easily and their immersion won't be broken as easily.
 
 ## WATCH OUT FOR THESE BAD THINGS!
+
+1. **Spawn triggers should always be marked as `Server Only`!**
+This is so important that I need to repeat it.
+### **Spawn triggers should always be marked as `Server Only`!**
+
+Why is this so important?
+* Spawn scripts are allowed to be run on the server machine, and also on any player's machine.
+* Spawn scripts don't care if they've already been run once.
+* If the spawn trigger isn't `Server Only` and you have 20 players, the script will run 21 times (20 players + 1 server).
+* If there's 6 enemies in a squad, 21 x 6 = 126.
+* 126 enemies will spawn at the same time.
+
+This happened to me once.  I had a trigger which spawned 45 enemies slowly (1 minute to spawn them all).  Because I forgot about this, _this_ happened:
+
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Make-spawn-triggers/mt-manyai.jpg)
+
+Doesn't look too bad?  There's **over 1200** enemies there.  The mission had to be cancelled.  _Don't let this be you!_
+
+2. Spawn markers should always be near to the center of the trigger.
+
+Think about this:
+
+* A spawn marker is 100m away from the edge of a trigger.
+* A player walks into the trigger.
+* A full enemy squad spawns 100m away from the player - basically right in their face.
+* Players get shredded.  Your AAR fills with angry complaints.
+* Not cool!
+
+Always try to keep spawn markers roughly 100m away from the trigger's center at most.  Need to cover a large town with enemies?  Make more triggers!  That's what I did for my nuclear-bomb hunt mission:
+
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Make-spawn-triggers/mt-multitrigger.jpg)
+
+There's three triggers here, for the center of town, the sough-west district and the north-east district.  This makes sure that players never have enemies spawn right in front of them, and also makes the enemies only spawn in when needed: you're not going to spawn north-east enemies until players have moved through the south-west.
+
+To get this working, I just followed the steps above three times.  To make this faster, you can copy-paste the first trigger and then change the names and lines of code.
