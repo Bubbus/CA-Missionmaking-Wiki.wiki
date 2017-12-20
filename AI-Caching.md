@@ -21,5 +21,6 @@
 ## Note about singleplayer.
 
 AI Caching breaks in singleplayer.  All AI are unloaded, even if they're close to you.  This can lead to you being shot by invisible enemies:  they will be cached, but they still exist on some level so they will still shoot at you.
+Any AI in your own squad will be unaffected by this - if you lead the squad, your squad can't be cached.
 
 Set the AI Caching distance to `0` when you're making and testing your mission - `0` will disable it.  Remember to set it back to a good value before you release the mission.
