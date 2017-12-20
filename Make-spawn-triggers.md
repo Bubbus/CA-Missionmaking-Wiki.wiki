@@ -124,7 +124,7 @@ Your squads are ready to go.  There is one last step but it's totally optional:
 
 What does this do?  Let's break it down:
 * `[] spawn { blah };` is a special code wrapper which tells Arma that your code is going to take a long time to run and it shouldn't wait around (or freeze!).  this is important because...
-* `sleep 4;` tells Arma to wait around for 4 seconds before moving to the next line of code.
+* `sleep 4;` tells Arma to wait around for 4 seconds before moving to the next line of code.  Because of the wrapper above, Arma won't wait, it'll just do other things for 4 seconds and then come back.
 * `if (!isServer) exitWith {};` makes sure the trigger is only running on the server.  This is a fail-safety for if you forget to tick the `Server Only` tick-box.  It isn't 100% necessary to add but if you forget to tick that tick-box then your mission will fail horribly.
 
 Because this code makes the squads spawn slower (1 squad per 4 seconds), your players are much less likely to notice "spawn lag" (which is when the game slows down a lot to process a lot of new AI at once).  Because the spawn lag is nearly removed with this method, you can surprise or ambush the players more easily and their immersion won't be broken as easily.
