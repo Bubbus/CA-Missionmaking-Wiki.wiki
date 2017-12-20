@@ -16,6 +16,7 @@
 * If your mission has a lot of pre-placed AI, you might want to turn down the Caching distance to have less AI loaded at a time.
 * If you have two objectives about 800m apart, it could be a good idea to set the caching distance to 750m so both objectives aren't loaded at the same time.
 * If your mission is in open terrain with very long visibility, you might want to make your AI Caching distance larger so players don't try to scout out distant areas and then see AI appear when they get closer.
+* Try not to set the caching distance any lower than 700m in normal conditions, because spawning AI becomes more noticeable there.  In jungles and nighttime, you can get away with 500 to 400m.
 
 ## Note about singleplayer.
 
