@@ -28,7 +28,7 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * Make sure vehicles don't just sit still.
 * Customize all the endings.
 * Make sure the date and year is right.
-* Check SafeStart is enabled.
+* [Check SafeStart is enabled.](./Safestart)
 * [Check AI caching is configured right.](./AI-Caching)
 * Put briefing text in briefing.
 * Remember to give squad leaders long range (152) radios.
