@@ -147,6 +147,7 @@ Why is this so important?
 This happened to me once.  I had a trigger which spawned 45 enemies slowly (1 minute to spawn them all).  Because I forgot about this, _this_ happened:
 
 ![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Make-spawn-triggers/mt-manyai.jpg)
+(Picture courtesy of Yozer.)
 
 Doesn't look too bad?  There's **over 1200** enemies there.  The mission had to be cancelled.  _Don't let this be you!_
 
