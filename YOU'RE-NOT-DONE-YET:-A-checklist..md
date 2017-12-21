@@ -26,7 +26,7 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * [Test all spawn-ins.](./Make-spawn-triggers)
 * [Test all waypoints.](./Test-waypoints)
 * [Make sure vehicles don't just sit still.](./Test-waypoints)
-* Customize all the endings.
+* [Customize all the endings.](./Customize-endings)
 * Make sure the date and year is right.
 * [Check SafeStart is enabled.](./Safestart)
 * [Check AI caching is configured right.](./AI-Caching)
