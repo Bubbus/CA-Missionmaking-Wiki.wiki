@@ -30,7 +30,7 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * [Make sure the date and year is right.](./Set-date)
 * [Check SafeStart is enabled.](./Safestart)
 * [Check AI caching is configured right.](./AI-Caching)
-* Put briefing text in briefing.
+* [Put briefing text in briefing.](./Add-briefing-text)
 * Remember to give squad leaders long range (152) radios.
 * Write a list of points to bring up at briefing.
 * Disable AI unconsciousness (CA doesn't like it).
