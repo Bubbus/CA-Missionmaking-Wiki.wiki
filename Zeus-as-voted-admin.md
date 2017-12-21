@@ -15,4 +15,4 @@ Do this for each of them:
 #adminVoted
 ```
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Zeus-as-voted-admin/zv-vote.jpg)
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Zeus-as-voted-admin/zv-voted.jpg)
