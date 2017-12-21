@@ -50,6 +50,7 @@ This will set the date without any effects or description - it'll just pop.  If 
 	sleep 0.1;
 	playSound3d ["WW2\Assets_s\Weapons\SoundFrameWork_s\tails\cannon\Forest_close_2.wss", player, false, getPos player, 5, 0.5];
 	
+	// Let the screen stay white for a second.  I use this time to hide AI spawning in.
 	sleep 1;
 	
 	// Fade the player's vision back in, over 6 seconds.
@@ -59,7 +60,11 @@ This will set the date without any effects or description - it'll just pop.  If 
 	"dynamicBlur" ppEffectAdjust [ 0 ];  
 	"dynamicBlur" ppEffectCommit 10;
 	
+	// Wait until the blur has faded.
 	sleep 10;
+	
+	// Disable the blur effect once we're done with it.
+	"dynamicBlur" ppEffectEnable true;   
 	
 	// Show some cool action movie situation text.
 	["OPERATION FLASHBACK", "Omaha Beach", "12/08/1940"] spawn BIS_fnc_infoText; 
