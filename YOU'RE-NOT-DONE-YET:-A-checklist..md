@@ -24,8 +24,8 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * [Give all enemies a loadout.](./Gearscript-made-fun)
 * [Test all triggers.](./Make-spawn-triggers)
 * [Test all spawn-ins.](./Make-spawn-triggers)
-* Test all waypoints.
-* Make sure vehicles don't just sit still.
+* [Test all waypoints.](./Test-waypoints)
+* [Make sure vehicles don't just sit still.](./Test-waypoints)
 * Customize all the endings.
 * Make sure the date and year is right.
 * [Check SafeStart is enabled.](./Safestart)
