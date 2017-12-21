@@ -64,7 +64,7 @@ This will set the date without any effects or description - it'll just pop.  If 
 	sleep 10;
 	
 	// Disable the blur effect once we're done with it.
-	"dynamicBlur" ppEffectEnable true;   
+	"dynamicBlur" ppEffectEnable false;   
 	
 	// Show some cool action movie situation text.
 	["OPERATION FLASHBACK", "Omaha Beach", "12/08/1940"] spawn BIS_fnc_infoText; 
