@@ -34,27 +34,34 @@ This will set the date without any effects or description - it'll just pop.  If 
 ```
 [] spawn 
 {
+	// Don't run visual effects on the server!
 	if (isDedicated) exitWith {};
 	
+	// Blur the screen in 0.1 seconds, with a strengh of 6.
 	"dynamicBlur" ppEffectEnable true;   
 	"dynamicBlur" ppEffectAdjust [ 6 ];
 	"dynamicBlur" ppEffectCommit 0.1;     
 
+	// White-out the screen in 0.1 seconds.
 	titleText [" ", "WHITE OUT", 0.1];
 	
+	// Play big booming sounds!  The first one is high-pitched and the 2nd one is low-pitched.
 	playSound3d ["WW2\Assets_s\Weapons\SoundFrameWork_s\tails\cannon\Forest_close_2.wss", player, false, getPos player, 5, 2];
 	sleep 0.1;
 	playSound3d ["WW2\Assets_s\Weapons\SoundFrameWork_s\tails\cannon\Forest_close_2.wss", player, false, getPos player, 5, 0.5];
 	
 	sleep 1;
 	
+	// Fade the player's vision back in, over 6 seconds.
 	titleText [" ", "WHITE IN", 6];
 	
+	// Un-blur the vision over 10 seconds (by setting the strength to 0).
 	"dynamicBlur" ppEffectAdjust [ 0 ];  
 	"dynamicBlur" ppEffectCommit 10;
 	
 	sleep 10;
 	
+	// Show some cool action movie situation text.
 	["OPERATION FLASHBACK", "Omaha Beach", "12/08/1940"] spawn BIS_fnc_infoText; 
 		
 };
