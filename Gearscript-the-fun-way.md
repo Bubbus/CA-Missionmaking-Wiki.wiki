@@ -44,6 +44,9 @@ more stuff under here...
 
 The hard part is now done.  Now comes the fun part.
 
+### NOTE: This tutorial is outdated due to the latest ACE update, which replaces the mission editor's arsenal.
+### You can still follow this guide, but instead of using the 'Edit Loadout...' option, go into Arma's main menu and use the Virtual Arsenal instead.
+
 ### Abusing Gearscript for fun and profit.
 
 1. Spawn a unit and right-click on it to open the menu.  Click on "Edit loadout...".
