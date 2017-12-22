@@ -7,7 +7,7 @@ To do Gearscript this way, you will need two things:
 2. To run Arma 3 in windowed or borderless-windowed mode (otherwise you'll have to wait 10 seconds every time you use the text editor).
 
 ### Getting ready...
-1. Get your text editor set up and go to your mission folder.  Once you're there, go into 'f', and then go into 'assignGear'.  You'll find a folder full of Gearscripts.
+1. Get your text editor set up and go to your mission folder.  Once you're there, go into `f`, and then go into `assignGear`.  You'll find a folder full of Gearscripts.
 
 ![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-gearfolder.jpg)
 
@@ -29,7 +29,7 @@ Once you've found that, select everything from that point downwards until you fi
 // LOADOUT: DEFAULT/UNDEFINED (use RIFLEMAN)
 ```
 
-Delete everything you have selected.  Once you're done, the file will be much shorter and the part directly after the `switch` like should look like this:
+Delete everything you have selected.  Once you're done, the file will be much shorter and the part directly after the `switch` line should look like this:
 ```
 switch (_typeofUnit) do
 {
