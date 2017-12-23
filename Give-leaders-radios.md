@@ -27,3 +27,5 @@ Here are the game's internal names for each radio - in the process linked above,
 * `ACRE_PRC343` - use this for the `AN/PRC-343` radio.
 * `ACRE_PRC152` - use this for the `AN/PRC-152` radio.
 * `ACRE_PRC117F` - use this for the `AN/PRC-117F` radio.
+
+After you do this, some leaders might have two radios instead of one radio.  This is better than them not having any radios at all - they can just drop the spare one.
