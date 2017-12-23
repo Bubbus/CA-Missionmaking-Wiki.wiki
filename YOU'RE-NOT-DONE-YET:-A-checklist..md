@@ -33,11 +33,10 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * [Put briefing text in briefing.](./Add-briefing-text)
 * [Remember to give squad leaders long range (152) radios.](./Give-leaders-radios)
 * [Write a list of points to bring up at briefing.](./Pre-run-preparations)
-* Disable AI unconsciousness (CA doesn't like it).
 * [Prepare to be CO as Zeus.](./Commanding-as-Zeus)
 * [Allow Zeus to speak BLUFOR language (eg. not Greek).](./Setup-Babel-Languages)
 * [Make sure you can trigger the endings (need to be admin before going to briefing screen).](./Customize-endings)
 * [Make sure Zeus is usable as a voted-in admin.](./Zeus-as-voted-admin)
 * Check the roster for squad names and structure errors.
 * [Make sure all spawn triggers and spawn calls are server only (_very_ important).](./Make-Spawners-Serverside)
-* Make a list of radio channels for each squad or vehicle.
+* [Make a list of radio channels for each squad or vehicle.](./Pre-run-preparations)
