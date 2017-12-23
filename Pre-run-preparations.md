@@ -12,7 +12,7 @@ Player: AARGH! (as he steps on multiple landmines at the same time)
 
 If your mission has any special circumstances in it, make sure to make a list so you can bring these up at the briefing.
 
-Long briefings are boring.  You can still run players through the mission background _and_ these special points within five minutes, which is around the time a lot of players lose interest in the briefing and go to get drinks and snacks instead.
+Long briefings are boring, so it's good that you can run players through the mission background _and_ these special points within five minutes, after which a lot of players tend to lose interest in the briefing and go to get drinks and snacks instead.
 
 Resist the temptation to spew out all the lore at briefing time - that's what Reddit is for.  Therefore, a good briefing goes as follows:
 
