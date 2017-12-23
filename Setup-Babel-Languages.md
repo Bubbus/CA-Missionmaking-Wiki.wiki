@@ -9,6 +9,8 @@ If you have a mission which uses troops from different nationalities, you might 
 // Courtesy of PabstMirror; https://www.reddit.com/r/arma/comments/3bpz0v/acre2_babel_help/csouhd9/
 
 // Sets up the languages.  You can have as many languages as you like but to keep it simple, just edit the ones below.
+// If you don't know what you're doing here, just edit the long name and leave the short name alone.
+// That means, change "English" but don't change "en".  It'll work the same because "en" doesn't appear in-game.
 f_available_languages = [
 ["en", "English"], // The BLUFOR language
 ["de", "German"], // The OPFOR language
