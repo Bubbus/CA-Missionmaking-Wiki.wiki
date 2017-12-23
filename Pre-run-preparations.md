@@ -41,7 +41,7 @@ You should have a rough mission plan already set out in the slotting post (e.g. 
 This can range from "there are landmines" to "enemies are mixed with civilians, check your fire!".
 You can absolutely keep some things secret from the players to cause surprise in the mission.  As a rule of thumb, any secret which can kill a player without them having time to react will cause some bad words in the AAR.  These include landmines, enemy bombing runs, snipers etc.  Anything else seems to be fine though - exercise your good judgment.
 
-5. Spend one minute taking questions from the players.
+6. Spend one minute taking questions from the players.
 
 There's a chance that this will take more than one minute - it usually won't, and sometimes it takes no time at all because nobody has any questions.
 
@@ -49,6 +49,6 @@ There's a chance that this will take more than one minute - it usually won't, an
 
 After taking questions from players, ask the CO to make a quick statement of what their initial plan will be.  Encourage them to draw lines on the map, or draw lines yourself as they speak.  If they appear indecisive, offer help or this will take a while.
 
-7. Go-time!
+8. Go-time!
 
 If everything went to plan, you will have taken about five minutes.  Congratulations!  Don't waste any more time and go play Arma.
