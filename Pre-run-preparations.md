@@ -1,5 +1,7 @@
 ## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
 
+## Pre-run prep #1: Prepare your briefing.
+
 After a while, it's tempting to just finish the mission and do everything else live.  If you have a great memory then this can work fine.  Otherwise, the briefing tends to go like this:
 
 ```
@@ -52,3 +54,23 @@ After taking questions from players, ask the CO to make a quick statement of wha
 8. Go-time!
 
 If everything went to plan, you will have taken about five minutes.  Congratulations!  Don't waste any more time and go play Arma.
+
+## Pre-run prep #2: Prepare your radio channels.
+
+Your troops and leaders should all have radios ((look here if you're not sure)[./Give-leaders-radios]).  They should also have radio channels!  Here's a typical radio channel layout:
+
+```
+CO:         152 channel 1.
+FAC/FVC:    152 channel 4.
+
+Alpha:      152 channel 2,    343 channel 1.
+Alpha 1:    152 channel 2,    343 channel 2.
+
+Bravo:      152 channel 3,    343 channel 3.
+Bravo 1:    152 channel 3,    343 channel 4.
+
+Vehicle 1:  152 channel 4.
+Vehicle 2:  152 channel 4.
+```
+
+Once you've decided on which radio channels should be used and which squads are assigned to them, write them on the mission's map using map markers.  This lets players see the channels in the briefing and also in-game, and keeps them in the right channels.
