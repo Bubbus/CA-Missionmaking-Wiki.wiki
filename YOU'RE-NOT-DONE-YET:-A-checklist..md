@@ -31,7 +31,7 @@ Each line of the checklist will open a page dedicated to why it's there, how to 
 * [Check SafeStart is enabled.](./Safestart)
 * [Check AI caching is configured right.](./AI-Caching)
 * [Put briefing text in briefing.](./Add-briefing-text)
-* Remember to give squad leaders long range (152) radios.
+* [Remember to give squad leaders long range (152) radios.](./Give-leaders-radios)
 * [Write a list of points to bring up at briefing.](./Pre-run-preparations)
 * Disable AI unconsciousness (CA doesn't like it).
 * [Prepare to be CO as Zeus.](./Commanding-as-Zeus)
