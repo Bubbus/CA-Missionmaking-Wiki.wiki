@@ -14,6 +14,8 @@ f_available_languages = [
 ["de", "German"], // The OPFOR language
 ["fr", "French"] // The INDFOR language
 ];
+
+// Don't edit under here unless you know what you're doing!
 {
     _x call acre_api_fnc_babelAddLanguageType;
 } forEach f_available_languages;
