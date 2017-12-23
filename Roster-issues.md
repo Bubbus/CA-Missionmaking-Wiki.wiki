@@ -10,4 +10,8 @@ Here's what this blob of units looks like in the editor:
 
 So what happened?  
 
-This happened to me when I took these units out of the boat to check their squad structures were good.  They were, but when I put them back into the boat then this happened.  Be aware, and always check your roster screen appears as you expect it before you release your mission.
+This happened to me when I took these units out of the boat to check their squad structures were good.  They were, but when I put them back into the boat then this happened.
+
+In addition, I completely forgot to check that the unit names were correct.  This is actually meant to be Charlie squad, but because I copied and pasted them from Alpha, their names are unchanged and they also appear to be Alpha slots.
+
+  Be aware, and always check your roster screen appears as you expect it before you release your mission.
