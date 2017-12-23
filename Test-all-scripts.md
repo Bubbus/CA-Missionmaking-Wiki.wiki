@@ -16,4 +16,4 @@ If you create or download a script to use in your mission, make sure you test it
 Code pasted into the Attributes page of an object will be executed globally.  This means the code will travel to every player in the game and be run on their game.  It will also run on the server, so every piece of the game is affected by the code.  This is useful in many cases, but if you aren't thinking about it it can hurt you in ways you don't expect.  This is why I recommend to test your mission with a friend - it will help to catch issues where global execution is happening where you don't expect it, or not happening when you do expect it.  
 
 * To control where execution occurs, use [remoteExec](https://community.bistudio.com/wiki/remoteExec).
-* For an example of where 4 can become dangerous, see the [Make spawners serverside](./Make-Spawners-Serverside) page.
+* For an example of where 4 can become dangerous, see the [Make spawn triggers](./Make-spawn-triggers) page.
