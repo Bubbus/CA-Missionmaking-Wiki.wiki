@@ -68,7 +68,7 @@ To use this code, you need to save it into your mission folder.  Here's how:
 
 5. Go into the mission editor and go into map mode (press `M`).  Find your logic entities.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Setup-Babel-Languages/bl-ents.jpg)
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Setup-Babel-Languages/bl-objs.jpg)
 
 6. Double-click on any of the hexagon icons to open up its Attributes page.  Paste the code below into its 'Init' box, after anything that's already in there:
 
