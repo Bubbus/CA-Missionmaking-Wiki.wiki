@@ -40,4 +40,6 @@ To use this, copy and paste it into the player's Attributes page (in the 'Init' 
 
 When you go into the slotting screen, pick this player to use and press your Zeus button (default `Y`) in-game.  You will be able to communicate with squad leaders, fire-team leaders and vehicle commanders.
 
-There is a chance that when you do this, your radio will sound like garbled noise.  This is because of ACRE2's Babel system, which thinks that you're on a different team and so it makes you speak a 'different language'.  To solve this problem, see the ['setup Babel languages'](./Setup-Babel-Languages) page.
+## NOTES:
+
+* There is a chance that when you do this, your radio will sound like garbled noise.  This is because of ACRE2's Babel system, which thinks that you're on a different team and so it makes you speak a 'different language'.  To solve this problem, see the ['setup Babel languages'](./Setup-Babel-Languages) page.
