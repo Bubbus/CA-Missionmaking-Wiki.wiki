@@ -50,6 +50,3 @@ You're done!  This is a Gearscript loadout which works on crates and vehicles in
 
 A `"crate_med"` means a medium-sized crate.  You should fill this with enough to supply a full-sized squad.  Admin supply drops use `"crate_med"`, so whatever you put in here will be used for those too.  
 This will also usually be a good amount of items for a vehicle too, so you only need to make a `"crate_med"` loadout for everything (unless you also want to make special crates with special weapons inside...).
-
-## Using Gearscript on players, crates and vehicles.
-Find out how to actually apply Gearscript to things with the steps below:
