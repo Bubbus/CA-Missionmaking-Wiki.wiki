@@ -89,6 +89,26 @@ Once you've done that, you might get a bug where the wrong sights appear on your
 ```
 Once you find it, delete it.  The bug will be fixed.
 
+### Why does this work?
+
+That line of code runs another script, which removes all of your weapons' attachments (like scopes and suppressors) and replaces them with some default attachments found in the gearscript.  
+
+This makes lots of sense if you're using gearsscript properly because it lets you set every weapon's attachments very quickly, but we're not using gearscript properly at all and we set up our attachments in the arsenal, so it just gets in our way.
+
+If you're interested, you can find these default attachments at the top of your gearscript.  They look like this:
+```
+// ATTACHMENTS - PRIMARY
+_attach1 = "acc_pointer_IR";	// IR Laser
+
+...
+
+_scope1 = "optic_Holosight";	// Holosight
+
+...
+
+// Default setup
+_attachments = [_attach1,_scope1]; // The default attachment set for most units, overwritten in the individual unitType
+```
 
 ## Note about crates
 If you do it this way, crates will have the wrong items inside.  You can fix this with the steps below:
