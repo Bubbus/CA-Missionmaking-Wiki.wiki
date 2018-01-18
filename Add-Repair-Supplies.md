@@ -1,5 +1,7 @@
 ## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
 
+### TO-DO: An update was made to ACE which makes it much easier to do this now.  It's very easy to find, but if you're interested in learning more then message me and I'll write an article about it.
+
 Vehicles in combat will be damaged.  It's a fact.  When it happens, an engineer should have all the supplies he needs to fix the damage and get the vehicle back in the fight.
 
 By default, a tracked vehicle carries one spare track, and a wheeled vehicle carries one spare wheel.  This is often not enough to repair the vehicle, so you should make more spares available.
