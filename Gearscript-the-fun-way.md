@@ -1,5 +1,7 @@
 ## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
 
+### TO-DO: Make a similar article for ACE Arsenal.  ACE Arsenal trims a few steps away from the process below.  If you've reached this page and want to know about ACE Arsenal loadouts, message me and I'll write an article for it.
+
 ## Doing 'Gearscript' (the fun way).
 
 To do Gearscript this way, you will need two things:
