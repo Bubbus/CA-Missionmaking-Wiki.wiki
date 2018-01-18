@@ -93,7 +93,7 @@ Once you find it, delete it.  The bug will be fixed.
 
 ### Why does this work?
 
-That line of code runs another script, which removes all of your weapons' attachments (like scopes and suppressors) and replaces them with some default attachments found in the gearscript.  
+That line of code links to another script, which removes all of your weapons' attachments (like scopes and suppressors) and replaces them with some default attachments found in the gearscript.  
 
 This makes lots of sense if you're using gearsscript properly because it lets you set every weapon's attachments very quickly, but we're not using gearscript properly at all and we set up our attachments in the arsenal, so it just gets in our way.
 
