@@ -83,6 +83,13 @@ To be totally clear, it should look like this:
 
 You can repeat this process (Steps 1-7) as many times as you like to make new loadouts.  Every time, paste your code underneath the one you pasted before, but always between your last code and the word `default`.
 
+## "It's not working!"
+* Make sure your loadout names are entirely lower-case.  A loadout named `"Diver"` will not work, but a loadout named `"diver"` will work.
+
+* Make sure to do the `_user` Find + Replace step for your loadout only, not for the whole gearscript file.  If you run that on the whole file, it will break.  Make sure to follow the steps above in the order that they are shown.
+
+* Don't forget the semi-colon at the end of `case "my-loadout":`.
+
 ## "My attachments are messed up!"
 
 Once you've done all of the above, you might get a bug where the wrong sights appear on your guns.  To fix this, search for this line near the bottom of your gearscript file:
