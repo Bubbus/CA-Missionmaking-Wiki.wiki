@@ -2,7 +2,7 @@
 
 ### Advanced Gearscript abuse: crates and vehicle loadouts.
 
-Doing the process above is a great way to make perfectly customized loadouts.  One of the downsides is that crates and vehicles don't have the right items in them anymore.  You can fix this easily with the following process - and if you do it exactly right then it'll work for admin supply drops too!  
+Doing 'gearscript abuse' is a great way to make perfectly customized loadouts.  One of the downsides is that scripted crates and vehicles don't have the right items in them anymore.  You can fix this easily with the following process - and if you do it exactly right then it'll work for admin supply drops too!  
 
 1. Look at the loadouts you made before.  You will see some lines which do things like `addItemToUniform` and `addItemToBackpack`.  These are usually things like ammo, bandages and grenades.  I've highlighted some examples below:
 
