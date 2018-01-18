@@ -1,5 +1,7 @@
 ## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
 
+### TO-DO: There is a way to configure Zeus slots so you don't even need to be an admin in order to use Zeus - this makes it much easier and less error-prone to work with.  If you've reached this page and are interested in doing this, message me and I'll write an article for it.
+
 By default, Zeus access is only for admins who log in with a password.  If you don't have an admin password, you will need to vote yourself as admin.  These facts don't mix.  Here's how to fix this:
 
 ## Allowing Zeus for voted admins.
