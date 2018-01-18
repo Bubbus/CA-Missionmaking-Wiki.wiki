@@ -83,7 +83,9 @@ To be totally clear, it should look like this:
 
 You can repeat this process (Steps 1-7) as many times as you like to make new loadouts.  Every time, paste your code underneath the one you pasted before, but always between your last code and the word `default`.
 
-Once you've done that, you might get a bug where the wrong sights appear on your guns.  To fix this, search for this line:
+## "My attachments are messed up!"
+
+Once you've done all of the above, you might get a bug where the wrong sights appear on your guns.  To fix this, search for this line near the bottom of your gearscript file:
 ```
 #include "f_assignGear_attachments.sqf";
 ```
