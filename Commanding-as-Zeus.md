@@ -23,10 +23,10 @@ if (!isDedicated) exitWith {};
 
 	// Disables ACE damage, like backblasts.
 	_unit setVariable ["ace_w_allow_dam", false, true];
-	[_unit, "ace_w_allow_dam", false, true] remoteExec ["setVariable", _unit, true];
+	[_unit, "ace_w_allow_dam", false, true] remoteExec ["setVariable", 0, true];
 	
 	// Disables most other damage, like gunshots and explosions.
-	[_unit, false] remoteExec ["allowDamage", _unit, true];
+	[_unit, false] remoteExec ["allowDamage", 0, true];
 
 	// Hides and freezes the player.
 	_unit hideObjectGlobal true;
