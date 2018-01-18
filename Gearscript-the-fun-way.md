@@ -44,14 +44,11 @@ more stuff under here...
 
 The hard part is now done.  Now comes the fun part.
 
-### NOTE: This tutorial is outdated due to the latest ACE update, which replaces the mission editor's arsenal.
-### You can still follow this guide, but instead of using the 'Edit Loadout...' option, go into Arma's main menu and use the Virtual Arsenal instead.
-
 ### Abusing Gearscript for fun and profit.
 
-1. Spawn a unit and right-click on it to open the menu.  Click on "Edit loadout...".
+1. Go into Arma's main menu and open up the Virtual Arsenal.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-editld.jpg)
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-virtarse.jpg)
 
 2. The Arsenal will appear, and you can equip your unit however you like.  This is the fun part!
 When you're ready, click on the "EXPORT" button.  A box will appear saying 'Data copied to clipboard'.
