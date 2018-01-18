@@ -56,7 +56,7 @@ The hard part is now done.  Now comes the fun part.
 2. The Arsenal will appear, and you can equip your unit however you like.  This is the fun part!
 When you're ready, click on the "EXPORT" button.  A box will appear saying 'Data copied to clipboard'.
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-santa.jpg)
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-sweater.jpg)
 
 3. Go to your text editor and paste the loadout into a new, empty text file.
 If this worked right, you should see some lines of code.  The first one should look like this:
@@ -71,7 +71,7 @@ If it does, the next step is easy.
 
 If you're not sure, look at the picture below.  When it's done it should look like this:
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-santacode.jpg)
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-sweatercase.jpg)
 
 Your loadout is ready.  Now it's time to add it to the Gearscript and you're done.
 
@@ -80,7 +80,7 @@ Your loadout is ready.  Now it's time to add it to the Gearscript and you're don
 
 To be totally clear, it should look like this:
 
-![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-addedgs.jpg)
+![](https://github.com/Bubbus/CA-Missionmaking-Wiki/raw/master/Gearscript-made-fun/gs-sweaterscript.jpg)
 
 7. If you did it right, your loadout is now ready to use!  When you get good at this, you will spend more time in the loadouts screen than in the text editor, and using Gearscript will become fun!
 
