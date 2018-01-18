@@ -1,5 +1,7 @@
 ## [< Back to the Checklist](./YOU'RE-NOT-DONE-YET:-A-checklist.)
 
+### TO-DO: Since writing this article I have found a better way to do this.  It involves using the ACRE Settings file and just changing the languages around.  If you've reached this page and are interested in learning about that, message me and I'll write an article for it.
+
 If you have a mission which uses troops from different nationalities, you might want to change the ACRE2 Babel languages so that the players 'speak' Russian instead of English, or the enemies speak German instead of Greek.  Here's how:
 
 ## Setting up Babel Languages:
