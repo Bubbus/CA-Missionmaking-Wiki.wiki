@@ -57,7 +57,7 @@ If everything went to plan, you will have taken about five minutes.  Congratulat
 
 ## Pre-run prep #2: Prepare your radio channels.
 
-Your troops and leaders should all have radios ((look here if you're not sure)[./Give-leaders-radios]).  They should also have radio channels!  Here's a typical radio channel layout:
+Your troops and leaders should all have radios ([look here if you're not sure](./Give-leaders-radios)).  They should also have radio channels!  Here's a typical radio channel layout:
 
 ```
 CO:         152 channel 1.
