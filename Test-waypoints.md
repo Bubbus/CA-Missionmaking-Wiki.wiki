@@ -29,3 +29,5 @@ AI Caching may interfere with vehicle crews.  To test if this is happening to yo
 (group this) setVariable ["f_cacheExcl", true];
 ```
 This will make the whole crew immune to AI Caching.  If this fixed the problem, keep it.  Otherwise, remove the line again to make sure the crew gets cached properly.
+
+5. If all else fails, you might still be able to salvage the situation.  Try making the squad leader the driver instead of the commander.  This gives the leader direct control over the vehicle, which can sometimes fix the problem.
