@@ -90,7 +90,7 @@ You can repeat this process (Steps 1-7) as many times as you like to make new lo
 
 * Make sure to do the `_user` Find + Replace step for your loadout only, not for the whole gearscript file.  If you run that on the whole file, it will break.  Make sure to follow the steps above in the order that they are shown.
 
-* Don't forget the semi-colon at the end of `case "my-loadout":`.
+* Don't forget the colon at the end of `case "my-loadout":`.
 
 ## "My attachments are messed up!"
 
