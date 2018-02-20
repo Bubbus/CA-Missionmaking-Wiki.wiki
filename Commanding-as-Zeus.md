@@ -14,24 +14,7 @@ The most important thing to do here is give him a long-range radio.  Go to the p
 
 3. Look at the code below.  This makes the player unkillable and invisible, but still allows you to use his radio:
 ```
-// Makes sure this only runs on the server machine.
-if (!isDedicated) exitWith {};
-
-[this] spawn
-{
-	params ["_unit"];
-
-	// Disables ACE damage, like backblasts.
-	_unit setVariable ["ace_w_allow_dam", false, true];
-	[_unit, ["ace_w_allow_dam",false,true]] remoteExec ["setVariable", 0, true];
-	
-	// Disables most other damage, like gunshots and explosions.
-	[_unit, false] remoteExec ["allowDamage", 0, true];
-
-	// Hides and freezes the player.
-	_unit hideObjectGlobal true;
-	_unit enableSimulationGlobal false;
-};
+[this, false, false] call ca_fnc_registerZeusPlayer;
 ```
 
 To use this, copy and paste it into the player's Attributes page (in the 'Init' box).
